@@ -1,0 +1,50 @@
+{
+  "name": "second-brain-windows",
+  "productName": "2nd Brain",
+  "version": "1.0.0",
+  "description": "2nd Brain for Windows: your shared memory with every Claude.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "build:renderer": "node scripts/build.mjs",
+    "start": "npm run build:renderer && electron .",
+    "test": "node --test test/*.test.js",
+    "dist": "npm run build:renderer && electron-builder --win nsis --x64 --arm64"
+  },
+  "build": {
+    "appId": "com.NeedlerC.SecondBrain",
+    "productName": "2nd Brain",
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**",
+      "dist/**",
+      "config.json",
+      "build/icon.png"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "2nd-Brain-Setup-${version}-${arch}.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "marked": "^18.4.2"
+  }
+}

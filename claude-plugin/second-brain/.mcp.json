@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "second-brain": {
+      "type": "http",
+      "url": "${SECOND_BRAIN_URL}/mcp",
+      "headers": { "Authorization": "Bearer ${SECOND_BRAIN_TOKEN}" }
+    }
+  }
+}

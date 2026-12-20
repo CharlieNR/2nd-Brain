@@ -1,0 +1,13 @@
+{
+  "name": "second-brain",
+  "owner": { "name": "CharlieNR" },
+  "metadata": { "description": "2nd Brain: a shared long-term memory for you and every Claude." },
+  "plugins": [
+    {
+      "name": "second-brain",
+      "source": "./claude-plugin/second-brain",
+      "description": "Connects Claude Code to your 2nd Brain: loads relevant memories at session start and saves what Claude learns, in every project.",
+      "version": "1.0.0"
+    }
+  ]
+}

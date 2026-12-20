@@ -1,0 +1,13 @@
+node_modules/
+server/dist/
+server/.env
+apple/AppwriteConfig.json
+apple/SecondBrain.xcodeproj/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.DS_Store
+windows/node_modules
+windows/dist
+windows/release
+windows/config.json

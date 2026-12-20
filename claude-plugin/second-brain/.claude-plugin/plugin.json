@@ -1,0 +1,7 @@
+{
+  "name": "second-brain",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to your 2nd Brain: loads relevant memories at session start and saves what Claude learns, in every project.",
+  "author": { "name": "Charlie" },
+  "keywords": ["memory", "knowledge", "second-brain", "mcp"]
+}
